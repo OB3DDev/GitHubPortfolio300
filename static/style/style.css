@@ -74,6 +74,7 @@ h1{
     justify-content: center;
     align-items: center;
     text-align: center;
+    gap: 10%;
     width: 100%;
     height: 50px;
     background-color: rgb(65, 65, 65);
@@ -124,219 +125,51 @@ h1{
 
 /*footer*/
 .f-frame {
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    display: flex;
-    height: 300px;
-    width: 100%;
-    background-color: rgb(168, 168, 168);
-    text-shadow: 1px 1px #555555;
+  display: grid;
+  height: 300px;
+  width: 100%;
+  grid-template-rows: 40px auto 100px auto; /* top gap, text, media row, bottom gap */
+  justify-items: center;
+  align-items: start;
+  background-color: rgb(168,168,168);
 }
 
-
-.social-media{
-    background-color: rgb(255, 255, 255);
-    position: relative;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    width: 100px;
-    height: 100px;
-    display: flex;
-    top: 0;
-    text-shadow: 1px 1px #555555;
+.text {
+  margin-top: 2%;
+  align-self: start; 
 }
+
+/*FOOTER*/
+/* centrerar social media knappar */
+.social-row {
+  display: flex;
+  justify-content: center;
+  margin-top: 3%;
+  gap: 20%;
+  align-self: start;
+}
+/* stil fÃ¶r social media knappar */
+.social-media {
+  width: 100px;
+  height: 100px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
 .media1{
-    right: 5%;
+    
 }
 .media2{
     
 }
 .media3{
-    left: 5%;
 }
 
-.text{
-    margin-top: 40px;
-}
 
-/*index.html*/
-.portrait{
-    max-width: 35%;
-    min-width: 30%;
-    height: 40%;
-    margin: 2%;
-    border-radius: 50%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    
-}
-
-.about-me{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    text-shadow: 1.5px 1px #555555;
-    width: 33%;
-    
-}
-
-.line{
-    margin-top: 2%;
-    margin-bottom: 1%;
-    height: 2px;
-    background-color: white;
-    width: 65%;
-    justify-content: center;
-    align-items: center;
-}
-
-.lp-frame {
-    position: relative;
-    max-width: 25%;
-    aspect-ratio: 1 / 1;
-    border: 2px solid white;
-    margin-bottom: 2%;
-    overflow: hidden; /* keeps content inside the frame */
-}
-
-.lp-img, .lp-desc, .lp-title {
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    transition: opacity 0.5s ease;
-    color: rgb(213, 213, 213);
-}
-
-.lp-img {
-    opacity: 1;
-}
-
-.lp-desc {
-    opacity: 0;
-    margin-top: 70%;
-}
-
-.lp-title {
-    opacity: 0;
-}
-
-.lp-frame:hover .lp-img {
-    opacity: 0.25;
-}
-
-.lp-frame:hover .lp-title, .lp-frame:hover .lp-desc{
-    opacity: 1;
-}
-
-@media (max-width: 768px) {
-  .lp-frame h2,
-  .lp-frame .lp-desc {
-    font-size: 0.9em;
-  }
-
-  .h-frame h1{
-    font-size: 200%;
-  }
-}
 
 /*list.html*/
 
-/*techniques.html*/
-.tech-pool-text{
-    margin-top:2%;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    display: flex;
-    padding: 1%;
-    background-color: rgb(53, 78, 218);
-    width: 50%;
-}
-
-.tech {
-  display: block;
-  position: relative;
-  padding-left: 35px;
-  margin-bottom: 12px;
-  cursor: pointer;
-  font-size: 22px;
-  -webkit-user-select: none;
-  -moz-user-select: none;
-  -ms-user-select: none;
-  user-select: none;
-}
-
-/* Hide the browser's default checkbox */
-.tech input {
-  position: absolute;
-  opacity: 0;
-  cursor: pointer;
-  height: 0;
-  width: 0;
-}
-
-/* Create a custom checkbox */
-.checkmark {
-  position: absolute;
-  top: 0;
-  left: 0;
-  height: 25px;
-  width: 25px;
-  background-color: #eee;
-}
-
-/* On mouse-over, add a grey background color */
-.tech:hover input ~ .checkmark {
-  background-color: #ccc;
-}
-
-/* When the checkbox is checked, add a blue background */
-.tech input:checked ~ .checkmark {
-  background-color: #ffffff;
-}
-
-/* Create the checkmark/indicator (hidden when not checked) */
-.checkmark:after {
-  content: "";
-  position: absolute;
-  display: none;
-}
-
-/* Show the checkmark when checked */
-.tech input:checked ~ .checkmark:after {
-  display: block;
-}
-
-/* Style the checkmark/indicator */
-.tech .checkmark:after {
-  left: 9px;
-  top: 5px;
-  width: 5px;
-  height: 10px;
-  border: solid rgb(0, 0, 0);
-  border-width: 0 3px 3px 0;
-  -webkit-transform: rotate(45deg);
-  -ms-transform: rotate(45deg);
-  transform: rotate(45deg);
-}
-
-.tech-pool{
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    display: flex;
-    padding: 1.5%;
-    margin-bottom: 2%;
-    width: 80%;
-    height: 100%;
-    background-color: rgb(53, 78, 218);
-}
 
 /*project.html*/
