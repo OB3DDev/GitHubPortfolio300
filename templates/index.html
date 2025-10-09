@@ -17,9 +17,9 @@
 		<nav>
 			<div class="nav">
 				<div class="pos-rel n-frame">
-					<div class="n-button n-home"> <a class="active" href="index.html">HOME</a> </div>
-					<div class="n-button n-list"> <a href="list.html">LIST</a> </div>
-					<div class="n-button n-techniques"> <a href="techniques.html">TECHNIQUES</a> </div>
+					<div class="n-button n-home"> <a class="active" href="{{ url_for('index')}}">HOME</a> </div>
+					<div class="n-button n-list"> <a href="{{ url_for('list')}}">LIST</a> </div>
+					<div class="n-button n-techniques"> <a href="{{ url_for('techniques')}}">TECHNIQUES</a> </div>
 				</div>
 			</div>
 		</nav>

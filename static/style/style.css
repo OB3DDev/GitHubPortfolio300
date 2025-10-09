@@ -114,7 +114,10 @@ h1{
    height: 100%;
 }
 
+
 .container {
+    flex: 1;
+    overflow-y: auto;
     justify-content: center;
     align-items: center;
     text-align: center;

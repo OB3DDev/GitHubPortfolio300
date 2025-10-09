@@ -15,17 +15,18 @@
 		</header>
 
 		<nav>
-			<div class="nav">
-				<div class="pos-rel n-frame">
-					<div class="n-button n-home"> <a href="index.html">HOME</a> </div>
-					<div class="n-button n-list"> <a class="active" href="list.html">LIST</a> </div>
-					<div class="n-button n-techniques"> <a href="techniques.html">TECHNIQUES</a> </div>
-				</div>
-			</div>
-		</nav>
+            <div class="nav">
+                <div class="pos-rel n-frame">
+                    <div class="n-button n-home"> <a href="{{ url_for('index')}}">HOME</a> </div>
+                    <div class="n-button n-list"> <a class="active" href="{{ url_for('list')}}">LIST</a> </div>
+                    <div class="n-button n-techniques"> <a href="{{ url_for('techniques')}}">TECHNIQUES</a> </div>
+                </div>
+            </div>
+        </nav>
 		
 			<div class ="container ">
 				<main >
+					<input type="text" class ="search-bar" placeholder="Search..." />
 					<div class="lp-row">
 						<div class="pos-rel lp-frame">
 							<img class="pos-rel lp-img" src="" alt="Project image"> 
@@ -78,3 +79,4 @@
 	
 </body>
 </html>
+list.html
