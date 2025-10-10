@@ -60,14 +60,30 @@
   overflow-y: auto; 
 }
 .search-bar {
-  display: block;      
-  margin: 8px auto;        
+      
   padding: 6px;
   border: 1px solid gray;
   font-size: 17px;
   width: 180px;            
 }
 
+select {
+ display: block;      
+  border: 2px solid gray;
+  background: #eeeeee;
+  padding: 10px;
+  transition: 0.4s;
+  width: 180px;
+}
 
+select:hover,
+select:focus {
+  background: #dddddd;
+}
 
-
+.search-row {
+  display: flex;
+  align-items: center; /* vertically align input and select */
+  gap: 10px;           /* spacing between elements */
+  justify-content: center; /* optional: center both elements in the row */
+}
