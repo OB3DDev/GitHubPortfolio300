@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="../static/style/style.css">
+  <link rel="stylesheet" href="../static/style/project_style.css">
+  <title>{{ project.project_name }}</title>
+</head>
+<body>
+
+<header>
+  <div class="pos-rel align-cen h-frame">
+    <h1>FIRST-NAME LAST-NAME</h1>
+  </div>
+</header>
+
+<!--Nav communicates with myFlaskProject.py to render the correct templates with the links-->
+<nav>
+  <div class="nav">
+    <div class="pos-rel n-frame">
+      <div class="n-button n-home"><a href="{{ url_for('index')}}">HOME</a></div>
+      <div class="n-button n-list"><a href="{{ url_for('list')}}">PROJECTS</a></div>
+      <div class="n-button n-techniques"><a href="{{ url_for('techniques')}}">TECHNIQUES</a></div>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <div class="container">
+    
+    <!--With myFlaskProject.py sending the project's data into project.html it can easily be accessed and used-->
+    <img class="pos-rel p-big_img" src="../static/images/{{ project.big_image }}" alt="Big project image">
+      <div class="p-big_caption"></div>
+
+    <div class="pos-rel p-title">{{ project.project_name }}</div>
+
+    <div class="pos-rel p-content">
+      <div class="p-text">
+        {{ project.long_description }}
+      </div>
+
+      <div class="p-info">
+        Project ID: {{ project.project_id }}<br>
+        Course ID: {{ project.course_id }}<br>
+        Course name: {{ project.course_name }}<br>
+        Techniques:
+        {% for t in project.techniques_used %}
+          <br>- {{ t }}
+        {% endfor %}
+        <br>Group size: {{ project.group_size }}
+        <br>Started: {{ project.start_date }}
+        <br>Finished: {{ project.end_date }}
+        <br>Academic credits: {{ project.academic_credits }}
+        <br>
+        <br>External link: <a href="{{ project.external_link }}">link</a>
+      </div>
+    </div>
+
+    <img class="pos-rel p-small_img" src="../static/images/{{ project.small_image }}" alt="Small project image">
+    <div class="p-small_caption"></div>
+
+  </div>
+</main>
+
+<footer class="pos-rel f-frame">
+  <div class="text">MORE</div>
+  <div class="social-row">
+    <div class="social-media" onclick="window.open('https://gitlab.liu.se/maxbj078-ollbe526', '_blank')" style="cursor: pointer;">
+      <img src="{{ url_for('static', filename='images/gitlab.png') }}" alt="GitLab">
+    </div>
+    <div class="social-media" onclick="window.open('https://instagram.com/', '_blank')" style="cursor: pointer;">
+      <img src="{{ url_for('static', filename='images/instagram.png') }}" alt="Instagram">
+    </div>
+    <div class="social-media" onclick="window.location.href='mailto:ollbe526@student.liu.se.com'" style="cursor: pointer;">
+      <img src="{{ url_for('static', filename='images/mail.png') }}" alt="Mail">
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

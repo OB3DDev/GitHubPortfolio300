@@ -1,0 +1,3 @@
+Portfolio-projekt
+Detta är ett enkelt portfolio-projekt byggt med Python, Flask och en JSON-databas.
+Applikationen visar projekt, låter dig söka och filtrera dem via ett webbaserat gränssnitt.

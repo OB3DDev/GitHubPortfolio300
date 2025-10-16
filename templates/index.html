@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="../static/style/style.css">
+    <link rel="stylesheet" href="../static/style/index_style.css">
+  <title>index</title>
+</head>
+<body>
+
+		<header>
+			<div class="pos-rel align-cen h-frame">
+				<h1>Olle Berglund</h1>
+			</div>
+		</header>
+		
+		<!--Nav communicates with myFlaskProject.py to render the correct templates with the links-->
+		<nav>
+			<div class="nav">
+				<div class="pos-rel n-frame">
+					<div class="n-button n-home"> <a class="active" href="{{ url_for('index')}}">HOME</a> </div>
+					<div class="n-button n-list"> <a href="{{ url_for('list')}}">PROJECTS</a> </div>
+					<div class="n-button n-techniques"> <a href="{{ url_for('techniques')}}">TECHNIQUES</a> </div>
+				</div>
+			</div>
+		</nav>
+
+			<main>
+			<div class ="pos-rel container ">
+				
+					<center>
+					<img class="pos-rel portrait" src="../static/style/portrait.jpg" alt="Portrait">
+						
+					<div class="pos-rel about-me">
+						Hi! My name is <br>Olle Berglund. <br> I am a student in the Innovative Programming program at LiU.
+						<br>Welcome to my portfolio!
+					</div>
+					<div class="pos-rel line"></div>
+					<h2>LATEST PROJECT</h2>
+
+					<a href="{{ url_for('project', p_id=latest_project.project_id) }}" class="p-frame-link">
+					<div class="pos-rel lp-frame" style="cursor: pointer;">
+
+						
+						<div class="lp-title">
+							<h2>{{latest_project.project_name}}</h2>
+						</div>
+
+						<div class="lp-desc">
+							{{latest_project.short_description}}
+						</div>
+
+ 						<img class="lp-img" src="../static/images/{{latest_project.small_image}}" alt="Latest project small image"> 						
+						
+					</div>
+					</a>
+					
+					</center>
+				
+			</div>
+			</main>
+
+		<footer class ="pos-rel f-frame ">
+            <div class="text">MORE</div>
+                <div class ="social-row">
+                    <div class="social-media" onclick="window.open('https://gitlab.liu.se/maxbj078-ollbe526', '_blank')" style="cursor: pointer;">
+						<img src="{{ url_for('static', filename='/style/gitlab.png') }}" alt="GitLab">                    
+					</div>
+                    <div class="social-media" onclick="window.open('https://instagram.com/', '_blank')" style="cursor: pointer;">
+                        <img src="{{ url_for('static', filename='/style/instagram.png') }}" alt="Instagram">
+                    </div>
+
+                    <div class="social-media" onclick="window.location.href='mailto:ollbe526@student.liu.se.com'" style="cursor: pointer;">
+                        <img src="{{ url_for('static', filename='/style/mail.png') }}" alt="Mail">
+                    </div>
+
+                </div>
+            </div>
+    	</footer>

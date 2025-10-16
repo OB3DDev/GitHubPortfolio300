@@ -1,0 +1,21 @@
+[
+
+    {
+        "big_image": "Big_img_port.png",
+        "project_name": "Portfolio hemsida",
+        "course_name": "Projekt: Egna datormiljön",
+        "group_size": 2,
+        "end_date": "2025-10-16",
+        "techniques_used": ["HTML", "CSS", "JavaScript", "Python", "Flask", "JSON"],
+        "academic_credits": "WUT?",
+        "small_image": "Small_img_port.png",
+        "long_description": "This portfolio website is built with HTML, CSS, JavaScript, and Python. It uses Flask to connect the website framework with the database. There are a total of four pages: one is the menu page, which shows an image and some information about me; one is for projects, where you can search and filter projects; one is for technologies, which filters by used technologies; and one page for individual projects.",
+        "course_id": " TDP003",
+        "project_id": 1,
+        "external_link": "YY",
+	"short_description": "This is a portfolio website with search and filtering functions for projects.",
+        "start_date": "2025-09-01",
+        "lulz_had": "over 9000"
+    }
+    
+]

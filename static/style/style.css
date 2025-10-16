@@ -1,0 +1,251 @@
+/*GENERAL*/
+html, body{
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: "Courier New", Courier, monospace;
+    letter-spacing: 3px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 1px 1px #555555;
+
+    height: auto;             
+    min-height: 100vh;        
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+h1{
+    font-size:60px;
+}
+
+.background {
+    background-color: rgb(25, 25, 25);
+    width: 100%;
+    height: 100%;
+    color: white;
+}
+
+.pos-abs{
+    position: absolute;
+    
+}
+.pos-rel{
+    position: relative;
+
+}
+.align-cen{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/*HEADER*/
+.h-frame{
+    display: flex;
+    background-color: rgb(83, 83, 83);
+    width: 100%;
+    height: 100px;
+    text-shadow: 1px 1px #2c2c2c;
+
+}
+
+/*NAV*/
+.nav a:link {
+  color: rgb(121, 121, 121);
+  text-decoration: none;
+}
+
+.nav a:visited {
+  color: rgb(121, 121, 121);
+  text-decoration: none;
+}
+
+.nav a:hover {
+  color: rgb(255, 255, 255);
+  background-color: transparent;
+  transition: 0.3s;
+  font-size: 28px;
+}
+
+.nav a.active {
+  color: rgb(255, 255, 255);
+  font-size: 28px;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+.n-frame{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 10%;
+    width: 100%;
+    height: 50px;
+    background-color: rgb(65, 65, 65);
+    display: flex;
+
+    border: 4px white;
+    border-top-style: solid;
+    border-bottom-style: solid;
+}
+
+.n-button{
+    color: rgb(136, 136, 136);
+    font-size: 24px;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 100px;
+    height: 50px;
+    display: flex;
+    top: 0;
+    text-shadow: 1px 1px #555555;
+}
+.n-home{
+    right: 10%;
+}
+.n-list{
+    
+}
+.n-techniques{
+    left: 10%;
+}
+
+/*MAIN*/
+.main{
+   height: 100%;
+}
+
+
+.container {
+    flex: 1;
+    overflow-y: auto;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(31, 31, 31);
+    min-height: 90vh;
+}
+
+/*footer*/
+.f-frame {
+  display: grid;
+  bottom: 0;
+  height: 300px;
+  width: 100%;
+  grid-template-rows: 40px auto 100px auto; /* top gap, text, media row, bottom gap */
+  justify-items: center;
+
+  background-color: rgb(168,168,168);
+  border-top: 4px white;
+  border-left: 0px;
+  border-right: 0px;
+  border-style: solid;
+}
+
+.text {
+  margin-top: 2%;
+  align-self: start; 
+  font-size: 40px;
+}
+
+/*FOOTER*/
+.social-row {
+  display: flex;
+  justify-content: center;
+  margin-top: 3%;
+  gap: 25%;
+  align-self: start;
+}
+/* stil fÃr social media knappar */
+.social-media {
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+
+}
+
+.media1{
+
+}
+.media2{
+
+}
+.media3{
+}
+.social-media > img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block;
+}
+
+.media1{
+    
+}
+.media2{
+    
+}
+.media3{
+}
+
+
+
+/*list.html*/
+
+
+/*project.html*/
+
+@media (max-width: 1080px) {
+  .h-frame h1{
+    font-size: 200%;
+  }
+
+  .n-button {
+    font-size: 20px;
+  }
+
+  .nav a:hover {
+  font-size: 24px;
+  }
+
+  .nav a.active {
+    font-size: 24px;
+  }
+
+  .n-home{
+    right: 0%;
+  }
+  .n-techniques{
+    left: 0%;
+  }
+}
+
+@media (max-width: 768px) {
+  .h-frame h1{
+    font-size: 200%;
+  }
+
+  .n-button {
+    font-size: 18px;
+  }
+
+  .nav a:hover {
+  font-size: 20px;
+
+  }
+
+  .nav a.active {
+    font-size: 20px;
+  }
+
+}
