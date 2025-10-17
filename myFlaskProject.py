@@ -18,23 +18,6 @@ def get_lp(projects):
     latest_project = projects[0]
     return latest_project
 
-def get_search_fields():
-    projects = db.load("data.json")
-    project = get_lp(projects)  # HÃ¤mtar dict eller liknande
-    excluded_keys = [
-        'big_image', 'small_image', 'Lulz_Had', 
-        'Start_Date_Obj', 'External_link', 
-        'Long_Description', 'Short_Description'
-    ]
-
-    search_fields = []
-    for key in project:
-        if key not in excluded_keys:
-            search_fields.append(key)
-
-    return search_fields
-    
-
 @app.route('/')
 def home():
     projects = db.load("data.json") #Loads data file (data.json)
@@ -74,8 +57,7 @@ def list():
         sort_by = get_sort_by  if get_sort_by  is not None else 'start_date'
 
         sort_order = request.args.get("sort_order") or "asc" # sets sort order to users chosie otherwise default to asc
-        print("Method:", request.method)
-        print("runnign search")
+
         #gets the projects from db 
         sorted_projects = db.search(
             projects,
@@ -93,7 +75,6 @@ def list():
                 unique_projects.append(p)
                 unique_project_id[p_id] = ''
 
-        print(request.method, request.url, request.args)
         #returns users choise to website 
         return render_template( 
             'list.html',
