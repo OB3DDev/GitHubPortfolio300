@@ -7,15 +7,30 @@
         "group_size": 2,
         "end_date": "2025-10-16",
         "techniques_used": ["HTML", "CSS", "JavaScript", "Python", "Flask", "JSON"],
-        "academic_credits": "WUT?",
+        "academic_credits": "6",
         "small_image": "Small_img_port.png",
         "long_description": "This portfolio website is built with HTML, CSS, JavaScript, and Python. It uses Flask to connect the website framework with the database. There are a total of four pages: one is the menu page, which shows an image and some information about me; one is for projects, where you can search and filter projects; one is for technologies, which filters by used technologies; and one page for individual projects.",
         "course_id": " TDP003",
         "project_id": 1,
-        "external_link": "YY",
+        "external_link": "https://gitlab.liu.se/tdp003-2025/ollbe526",
 	"short_description": "This is a portfolio website with search and filtering functions for projects.",
-        "start_date": "2025-09-01",
-        "lulz_had": "over 9000"
+        "start_date": "2025-09-01"
+    },
+    {
+        "big_image": "Big_img_game.png",
+        "project_name": "The Game (TDP005)",
+        "course_name": "Projekt: Objektorienterat system",
+        "group_size": 4,
+        "end_date": "2025-12-18",
+        "techniques_used": ["C++", "SFML"],
+        "academic_credits": "6",
+        "small_image": "Small_img_port.png",
+        "long_description": " Designed and implemented a game in C++17 using SFML. Built a game engine loop with a state machine and multiple menus (start, name entry, pause, game over, leaderboard). Implemented enemy spawning with increasing intensity, player progression with level-up choices, weapons (assault rifle/shotgun/sniper), projectiles, collisions, obstacles, and a persistent leaderboard/highscore system.",
+        "course_id": " TDP005",
+        "project_id": 2,
+        "external_link": "https://gitlab.liu.se/tdp005-group/tdp005",
+	"short_description": "Top-down arcade survival game built in C++ with SFML.",
+        "start_date": "2025-11-12"
     }
     
 ]
