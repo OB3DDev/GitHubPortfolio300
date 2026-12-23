@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="/static/style/style.css">
+  <link rel="stylesheet" href="/static/style/techniques_style.css">
+  <title>techniques</title>
+</head>
+<body>
+
+		<header>
+			<div class="pos-rel align-cen h-frame">
+				<h1>Olle Berglund</h1>
+			</div>
+		</header>
+
+    <!--Nav communicates with myFlaskProject.py to render the correct templates with the links-->
+		<nav>
+			<div class="nav">
+				<div class="pos-rel n-frame">
+					<div class="n-button n-home"> <a href="/index/">HOME</a> </div>
+					<div class="n-button n-list"> <a href="/list/">PROJECTS</a> </div>
+					<div class="n-button n-techniques"> <a class="active" href="/techniques/">TECHNIQUES</a> </div>
+				</div>
+			</div>
+		</nav>
+
+		 
+
+	
+		<main>
+  <div class="container">
+    <!--To grab and send data back and forth between the database and the presentation we have to use a form -->
+    <form action="/techniques" method="GET" class="container">
+
+    <!--Grabs the techniques from each project and makes each one a checkbox button that can post data to myFlaskProject.py-->
+		<div class="tech-pool">
+  			<div class="tech-row">
+    			
+      				<label class="tech">C++
+        				<input type="checkbox" name="checked" value="C++"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">CSS
+        				<input type="checkbox" name="checked" value="CSS"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">Cloud Firestore
+        				<input type="checkbox" name="checked" value="Cloud Firestore"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">Dart
+        				<input type="checkbox" name="checked" value="Dart"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">Firebase Authentication
+        				<input type="checkbox" name="checked" value="Firebase Authentication"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">Flask
+        				<input type="checkbox" name="checked" value="Flask"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">Flutter
+        				<input type="checkbox" name="checked" value="Flutter"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">GoRouter
+        				<input type="checkbox" name="checked" value="GoRouter"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">Google Gemini API
+        				<input type="checkbox" name="checked" value="Google Gemini API"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">HTML
+        				<input type="checkbox" name="checked" value="HTML"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">JSON
+        				<input type="checkbox" name="checked" value="JSON"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">JSON Parsing
+        				<input type="checkbox" name="checked" value="JSON Parsing"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">JavaScript
+        				<input type="checkbox" name="checked" value="JavaScript"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">Mocha
+        				<input type="checkbox" name="checked" value="Mocha"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">MongoDB
+        				<input type="checkbox" name="checked" value="MongoDB"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">NVD API
+        				<input type="checkbox" name="checked" value="NVD API"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">NoSQL
+        				<input type="checkbox" name="checked" value="NoSQL"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">Node.js
+        				<input type="checkbox" name="checked" value="Node.js"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">Python
+        				<input type="checkbox" name="checked" value="Python"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">REST APIs
+        				<input type="checkbox" name="checked" value="REST APIs"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">Ruby
+        				<input type="checkbox" name="checked" value="Ruby"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">SFML
+        				<input type="checkbox" name="checked" value="SFML"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">Supertest
+        				<input type="checkbox" name="checked" value="Supertest"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">game-development
+        				<input type="checkbox" name="checked" value="game-development"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">language-design
+        				<input type="checkbox" name="checked" value="language-design"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+      				<label class="tech">oop
+        				<input type="checkbox" name="checked" value="oop"
+          				> <!--If a technique is in searched_techs it is checked, this data is sent to flask-->
+       					 <span class="checkmark"></span>
+      				</label>
+   			 	
+			</div>
+		</div>
+
+    <!--Uses POST to send the results to myFlaskProject.py for filtering-->
+		<div class="filter-button-frame"> <button type="submit" class="filter-button">FILTER</button> </div>
+
+	<!--Flask sends all projects that exist in data.json in a list and with that we loop through the list.
+  With each loop we display the project with css classes-->
+  <div class="p-row">
+    
+      <a href="/project/1/" class="p-frame-link"> 
+        <div class="pos-rel p-frame">
+          <div class="pos-abs p-title"><h2>Portfolio website</h2></div>
+          <div class="pos-abs p-desc">This is a portfolio website with search and filtering functions for projects.</div>
+          <img class="pos-rel p-img" src="/static/images/Small_img_port.png" alt="Small_img_port.png">
+        </div>
+      </a>
+
+    
+      <a href="/project/2/" class="p-frame-link"> 
+        <div class="pos-rel p-frame">
+          <div class="pos-abs p-title"><h2>The Game (TDP005)</h2></div>
+          <div class="pos-abs p-desc">Top-down arcade survival game built in C++ with SFML.</div>
+          <img class="pos-rel p-img" src="/static/images/Small_img_game.png" alt="Small_img_game.png">
+        </div>
+      </a>
+
+    
+      <a href="/project/3/" class="p-frame-link"> 
+        <div class="pos-rel p-frame">
+          <div class="pos-abs p-title"><h2>Lynx: Custom Programing Language(TDP005)</h2></div>
+          <div class="pos-abs p-desc">A statically typed language made in Ruby, inspired by C++ and C# syntax.</div>
+          <img class="pos-rel p-img" src="/static/images/Small_img_language.png" alt="Small_img_language.png">
+        </div>
+      </a>
+
+    
+      <a href="/project/4/" class="p-frame-link"> 
+        <div class="pos-rel p-frame">
+          <div class="pos-abs p-title"><h2>Social Web Application (TDP013)</h2></div>
+          <div class="pos-abs p-desc">A social web application where users can send friend requests and post messages.</div>
+          <img class="pos-rel p-img" src="/static/images/Small_img_Social.png" alt="Small_img_Social.png">
+        </div>
+      </a>
+
+    
+      <a href="/project/5/" class="p-frame-link"> 
+        <div class="pos-rel p-frame">
+          <div class="pos-abs p-title"><h2>ViligantOP: vulnerability analysis application</h2></div>
+          <div class="pos-abs p-desc">A vulnerability analysis application where users can search the NVD for security vulnerabilities, get AI-assisted explanations, save vulnerabilities, and track their activity.</div>
+          <img class="pos-rel p-img" src="/static/images/Small_img_CVE.png" alt="Small_img_CVE.png">
+        </div>
+      </a>
+
+    
+  </div>
+
+
+  </form>
+
+  </div>
+</main>
+
+		
+
+		<footer class ="pos-rel f-frame ">
+            <div class="text">MORE</div>
+                <div class ="social-row">
+                    <div class="social-media" onclick="window.open('https://gitlab.liu.se/maxbj078-ollbe526', '_blank')" style="cursor: pointer;">
+                        <img src="/static/style/gitlab.png" alt="GitLab">
+                    </div>
+
+                    <div class="social-media"  onclick="window.open('https://www.instagram.com/olle.t.berglund/', '_blank')"  style="cursor: pointer;">
+                        <img src="/static/style/instagram.png" alt="Instagram">
+                    </div>
+
+                    <div class="social-media" onclick="window.location.href='mailto:ollbe526@student.liu.se.com'" style="cursor: pointer;">
+                        <img src="/static/style/mail.png" alt="Mail">
+                    </div>
+
+                </div>
+            </div>
+    	</footer>
+
+
+	
+</body>
+</html>

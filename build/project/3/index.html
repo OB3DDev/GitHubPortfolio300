@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="/static/style/style.css">
+  <link rel="stylesheet" href="/static/style/project_style.css">
+  <title>Lynx: Custom Programing Language(TDP005)</title>
+</head>
+<body>
+
+<header>
+  <div class="pos-rel align-cen h-frame">
+    <h1>Olle Berglund</h1>
+  </div>
+</header>
+
+<!--Nav communicates with myFlaskProject.py to render the correct templates with the links-->
+<nav>
+  <div class="nav">
+    <div class="pos-rel n-frame">
+      <div class="n-button n-home"><a href="/index/">HOME</a></div>
+      <div class="n-button n-list"><a href="/list/">PROJECTS</a></div>
+      <div class="n-button n-techniques"><a href="/techniques/">TECHNIQUES</a></div>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <div class="container">
+    
+    <!--With myFlaskProject.py sending the project's data into project.html it can easily be accessed and used-->
+    <div class="pos-rel p-title">Lynx: Custom Programing Language(TDP005)</div>
+      <div class="p-hero">
+        <div class="p-hero_media">
+            <img class="pos-rel p-big_img" src="/static/images/Big_img_language.png" alt="Big project image">
+            <div class="p-big_caption"></div>
+        </div>
+            <div class="p-info">
+          Project ID: 3<br>
+          Course ID:  TDP019<br>
+          Course name: Datorspråk<br>
+          Techniques:
+          
+            <br>- Ruby
+          
+            <br>- language-design
+          
+          <br>Group size: 2
+          <br>Started: 2026-02-16
+          <br>Finished: 2026-05-26
+          <br>Academic credits: 10
+          <br>
+          <br>External link: <a href="https://gitlab.liu.se/fatmo200/tdp019-2026">link</a>
+        </div>
+          
+      </div>
+      <div class="pos-rel p-content">
+        <div class="p-text">
+          Designed and implemented a statically typed, interpreted language in Ruby with C++ and C# inspired syntax, defining the grammar, tokens and evaluation on top of a provided parser library. The language supports int, float, string and bool types, typed arrays, if/else-if/else statements and while loops, as well as functions with parameters, typed return values and recursion. It uses lexical scoping and type checks at declaration, assignment and return. 
+        </div>
+      </div>
+    <img class="pos-rel p-small_img" src="/static/images/Small_img_language.png" alt="Small project image">
+    <div class="p-small_caption"></div>
+  </div>
+</main>
+
+<footer class="pos-rel f-frame">
+  <div class="text">MORE</div>
+  <div class="social-row">
+    <div class="social-media" onclick="window.open('https://gitlab.liu.se/maxbj078-ollbe526', '_blank')" style="cursor: pointer;">
+      <img src="/static/style/gitlab.png" alt="GitLab">
+    </div>
+    <div class="social-media"  onclick="window.open('https://www.instagram.com/olle.t.berglund/', '_blank')"  style="cursor: pointer;">
+      <img src="/static/style/instagram.png" alt="Instagram">
+    </div>
+    <div class="social-media" onclick="window.location.href='mailto:ollbe526@student.liu.se.com'" style="cursor: pointer;">
+      <img src="/static/style/mail.png" alt="Mail">
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

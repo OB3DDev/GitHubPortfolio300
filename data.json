@@ -13,7 +13,7 @@
         "course_id": " TDP003",
         "project_id": 1,
         "external_link": "https://gitlab.liu.se/tdp003-2025/ollbe526",
-	"short_description": "This is a portfolio website with search and filtering functions for projects.",
+	    "short_description": "This is a portfolio website with search and filtering functions for projects.",
         "start_date": "2025-09-01"
     },
     {
@@ -29,8 +29,58 @@
         "course_id": " TDP005",
         "project_id": 2,
         "external_link": "https://gitlab.liu.se/tdp005-group/tdp005",
-	"short_description": "Top-down arcade survival game built in C++ with SFML.",
+	    "short_description": "Top-down arcade survival game built in C++ with SFML.",
         "start_date": "2025-11-12"
-    }
+    },
+       {
+       "big_image": "Big_img_language.png",
+       "project_name": "Lynx: Custom Programing Language(TDP005)",
+       "course_name": "Datorspråk",
+       "group_size": 2,
+       "end_date": "2026-05-26",
+       "techniques_used": ["Ruby", "language-design"],
+       "academic_credits": "10",
+       "small_image": "Small_img_language.png",
+       "long_description": "Designed and implemented a statically typed, interpreted language in Ruby with C++ and C# inspired syntax, defining the grammar, tokens and evaluation on top of a provided parser library. The language supports int, float, string and bool types, typed arrays, if/else-if/else statements and while loops, as well as functions with parameters, typed return values and recursion. It uses lexical scoping and type checks at declaration, assignment and return. ",
+       "course_id": " TDP019",
+       "project_id": 3,
+       "external_link": "https://gitlab.liu.se/fatmo200/tdp019-2026",
+       "short_description": "A statically typed language made in Ruby, inspired by C++ and C# syntax.",
+       "start_date": "2026-02-16"
+   },
+      {
+       "big_image": "Big_img_Social.png",
+       "project_name": "Social Web Application (TDP013)",
+       "course_name": "Web Programming and Interactivity",
+       "group_size": 2,
+       "end_date": "2026-10-13",
+       "techniques_used": ["JavaScript","Node.js","MongoDB","NoSQL","Mocha","Supertest"],
+       "academic_credits": "6",
+       "small_image": "Small_img_Social.png",
+       "long_description": "We built a Social Web Application with a Node.js and MongoDb backend and a React frontend. We divided the work between us where I was responsible for the backend, including registration, login and logout,password hashing, and a RESET API for friend requests( send, accept, deny, remove friend, list friends). My partner built the frontend, including search, the friend lists, and displaying errors to the user. ",
+       "course_id": " TDP013",
+       "project_id": 4,
+       "external_link": "https://gitlab.liu.se/TDP013-Webbprogrammering-och-interaktivitet/ht2026/C7",
+       "short_description": "A social web application where users can send friend requests and post messages.",
+       "start_date": "2026-10-09"
+   },
+      {
+       "big_image": "Big_img_CVE.png",
+       "project_name": "ViligantOP: vulnerability analysis application",
+       "course_name": " Project: Entrepreneurial Programming ",
+       "group_size": 1,
+       "end_date": "2026-12-18",
+       "techniques_used":  ["Flutter", "Dart", "NVD API", "REST APIs", "JSON Parsing", "Firebase Authentication", "Cloud Firestore", "Google Gemini API", "GoRouter"],
+       "academic_credits": "10",
+       "small_image": "Small_img_CVE.png",
+       "long_description": " I developed a vulnerability analysis application using Flutter and Dart. The application integrates the National Vulnerability Database (NVD) API to search for known security vulnerabilities and process data returned in different JSON structures. It also integrates Google's Gemini API to provide AI-assisted explanations of vulnerabilities and their potential impact. Firebase Authentication and Cloud Firestore are used to manage user authentication and store user-specific data, including saved vulnerabilities and chat messages. Additional features include searching saved vulnerabilities, tracking application usage through statistics, and a responsive user interface with customizable appearance settings.",
+       "course_id": " TDP028",
+       "project_id": 5,
+       "external_link": "https://gitlab.liu.se/ollbe526/tdp028",
+       "short_description": "A vulnerability analysis application where users can search the NVD for security vulnerabilities, get AI-assisted explanations, save vulnerabilities, and track their activity.",
+       "start_date": "2026-08-24"
+   }
+
+
     
 ]

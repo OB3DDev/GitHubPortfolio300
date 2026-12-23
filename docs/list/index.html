@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="../static/style/style.css"> 
+  <link rel="stylesheet" href="../static/style/list_style.css">   
+  <title>list</title>
+</head>
+<body>
+
+		<header>
+			<div class="pos-rel align-cen h-frame">
+				<h1>Olle Berglund</h1>
+			</div>
+		</header>
+
+		<!--Nav communicates with myFlaskProject.py to render the correct templates with the links-->
+		<nav>
+			<div class="nav">
+				<div class="pos-rel n-frame">
+					<div class="n-button n-home">
+						<a href="../index/index.html">HOME</a>
+					</div>
+					<div class="n-button n-list">
+						<a class="active" href="index.html">PROJECTS</a>
+					</div>
+					<div class="n-button n-techniques">
+						<a href="../techniques/index.html">TECHNIQUES</a>
+					</div>
+				</div>
+			</div>
+		</nav>
+		
+			<div class ="container ">
+				<main >
+					<div class="search-row">
+						<form class="ls-form" name="search" action="/list" method="get">
+							
+							<input type="text" class="search-bar" name="search" placeholder="Search..." value=""/>
+							
+							<div class="multiselect">
+								<div class="selectBox" onclick="toggleCheckboxes()">
+									<span>Search Fields</span>
+								</div>
+								<div class="checkboxes">
+									<label>
+										<input type="checkbox" name="search_field" value="start_date" > Start date
+									</label>
+									<label>
+										<input type="checkbox" name="search_field" value="course_name" > Course name
+									</label>
+									<label>
+										<input type="checkbox" name="search_field" value="group_size" > Group size
+									</label>
+									<label>
+										<input type="checkbox" name="search_field" value="academic_credits" > Academic credits
+									</label>
+									<label>
+										<input type="checkbox" name="search_field" value="techniques_used" > Techniques used
+									</label>
+									<label>
+										<input type="checkbox" name="search_field" value="project_name" > Project name
+									</label>
+									<label>
+										<input type="checkbox" name="search_field" value="course_id" > Course id
+									</label>
+									<label>
+										<input type="checkbox" name="search_field" value="end_date" > End date
+									</label>
+									<label>
+										<input type="checkbox" name="search_field" value="project_id" > Project id
+									</label>
+								</div>
+							</div>
+
+							<script>
+							function toggleCheckboxes() {
+								const checkboxes = document.querySelector(".checkboxes");
+								checkboxes.classList.toggle("open");
+							}
+							</script>
+
+							<select name="sort_by" class="search-bar">
+								<option value="" disabled selected>Sort by</option>
+								<option value="start_date" >Start date</option>
+								<option value="end_date" selected>End date</option>
+								<option value="project_id" >Project id</option>
+								<option value="group_size" >Group size</option>
+							</select>
+
+							<select name="sort_order" class="search-bar">
+								<option value="" disabled selected>Sort order</option>
+								<option value="asc" >Ascending</option>
+								<option value="desc" selected>Descending</option>
+							</select>
+
+							<input type="submit" class="ls-bttn" value="search">
+						</form>
+					</div>
+
+					<div class="lp-row">
+						
+
+						<a href="../project/5/index.html" class="lp-frame-link">
+							
+							<div class="lp-frame">
+								<div class="lp-wrapper">
+									<img class="lp-img" src="../static/images/Small_img_CVE.png" alt="Small_img_CVE.png">
+									<div class="lp-desc">
+										<h2>ViligantOP: vulnerability analysis application</h2>
+										<p>A vulnerability analysis application where users can search the NVD for security vulnerabilities, get AI-assisted explanations, save vulnerabilities, and track their activity.</p>
+									</div>
+								</div>
+							</div>
+							
+						</a>
+
+						
+
+						<a href="../project/4/index.html" class="lp-frame-link">
+							
+							<div class="lp-frame">
+								<div class="lp-wrapper">
+									<img class="lp-img" src="../static/images/Small_img_Social.png" alt="Small_img_Social.png">
+									<div class="lp-desc">
+										<h2>Social Web Application (TDP013)</h2>
+										<p>A social web application where users can send friend requests and post messages.</p>
+									</div>
+								</div>
+							</div>
+							
+						</a>
+
+						
+
+						<a href="../project/3/index.html" class="lp-frame-link">
+							
+							<div class="lp-frame">
+								<div class="lp-wrapper">
+									<img class="lp-img" src="../static/images/Small_img_language.png" alt="Small_img_language.png">
+									<div class="lp-desc">
+										<h2>Lynx: Custom Programing Language(TDP005)</h2>
+										<p>A statically typed language made in Ruby, inspired by C++ and C# syntax.</p>
+									</div>
+								</div>
+							</div>
+							
+						</a>
+
+						
+
+						<a href="../project/2/index.html" class="lp-frame-link">
+							
+							<div class="lp-frame">
+								<div class="lp-wrapper">
+									<img class="lp-img" src="../static/images/Small_img_game.png" alt="Small_img_game.png">
+									<div class="lp-desc">
+										<h2>The Game (TDP005)</h2>
+										<p>Top-down arcade survival game built in C++ with SFML.</p>
+									</div>
+								</div>
+							</div>
+							
+						</a>
+
+						
+
+						<a href="../project/1/index.html" class="lp-frame-link">
+							
+							<div class="lp-frame">
+								<div class="lp-wrapper">
+									<img class="lp-img" src="../static/images/Small_img_port.png" alt="Small_img_port.png">
+									<div class="lp-desc">
+										<h2>Portfolio website</h2>
+										<p>This is a portfolio website with search and filtering functions for projects.</p>
+									</div>
+								</div>
+							</div>
+							
+						</a>
+
+						
+					</div>
+
+				</main>
+			</div>
+	
+			<footer class ="pos-rel f-frame ">
+			<div class="text">MORE</div>
+				<div class ="social-row">
+					<div class="social-media" onclick="window.open('https://gitlab.liu.se/maxbj078-ollbe526', '_blank')" style="cursor: pointer;">
+						<img src="../static/style/gitlab.png" alt="GitLab">
+					</div>
+
+					<div class="social-media"  onclick="window.open('https://www.instagram.com/olle.t.berglund/', '_blank')"  style="cursor: pointer;">
+						<img src="../static/style/instagram.png" alt="Instagram">
+					</div>
+
+					<div class="social-media" onclick="window.location.href='mailto:ollbe526@student.liu.se.com'" style="cursor: pointer;">
+						<img src="../static/style/mail.png" alt="Mail">
+					</div>
+
+				</div>
+			</div>
+			</footer>
+</body>
+</html>

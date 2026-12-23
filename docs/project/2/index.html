@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="../../static/style/style.css">
+  <link rel="stylesheet" href="../../static/style/project_style.css">
+  <title>The Game (TDP005)</title>
+</head>
+<body>
+
+<header>
+  <div class="pos-rel align-cen h-frame">
+    <h1>Olle Berglund</h1>
+  </div>
+</header>
+
+<!--Nav communicates with myFlaskProject.py to render the correct templates with the links-->
+<nav>
+  <div class="nav">
+    <div class="pos-rel n-frame">
+      <div class="n-button n-home"><a href="../../index/index.html">HOME</a></div>
+      <div class="n-button n-list"><a href="../../list/index.html">PROJECTS</a></div>
+      <div class="n-button n-techniques"><a href="../../techniques/index.html">TECHNIQUES</a></div>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <div class="container">
+    
+    <!--With myFlaskProject.py sending the project's data into project.html it can easily be accessed and used-->
+    <div class="pos-rel p-title">The Game (TDP005)</div>
+      <div class="p-hero">
+        <div class="p-hero_media">
+            <img class="pos-rel p-big_img" src="../../static/images/Big_img_game.png" alt="Big project image">
+            <div class="p-big_caption"></div>
+        </div>
+            <div class="p-info">
+          Project ID: 2<br>
+          Course ID:  TDP005<br>
+          Course name: Projekt: Objektorienterat system<br>
+          Techniques:
+          
+            <br>- C++
+          
+            <br>- SFML
+          
+            <br>- oop
+          
+            <br>- game-development
+          
+          <br>Group size: 4
+          <br>Started: 2025-11-12
+          <br>Finished: 2025-12-18
+          <br>Academic credits: 6
+          <br>
+          <br>External link: <a href="https://gitlab.liu.se/tdp005-group/tdp005">link</a>
+        </div>
+          
+      </div>
+      <div class="pos-rel p-content">
+        <div class="p-text">
+           Designed and implemented a game in C++17 using SFML. Built a game engine loop with a state machine and multiple menus (start, name entry, pause, game over, leaderboard). Implemented enemy spawning with increasing intensity, player progression with level-up choices, weapons (assault rifle/shotgun/sniper), projectiles, collisions, obstacles, and a persistent leaderboard/highscore system.
+        </div>
+      </div>
+    <img class="pos-rel p-small_img" src="../../static/images/Small_img_game.png" alt="Small project image">
+    <div class="p-small_caption"></div>
+  </div>
+</main>
+
+<footer class="pos-rel f-frame">
+  <div class="text">MORE</div>
+  <div class="social-row">
+    <div class="social-media" onclick="window.open('https://gitlab.liu.se/maxbj078-ollbe526', '_blank')" style="cursor: pointer;">
+      <img src="../../static/style/gitlab.png" alt="GitLab">
+    </div>
+    <div class="social-media"  onclick="window.open('https://www.instagram.com/olle.t.berglund/', '_blank')"  style="cursor: pointer;">
+      <img src="../../static/style/instagram.png" alt="Instagram">
+    </div>
+    <div class="social-media" onclick="window.location.href='mailto:ollbe526@student.liu.se.com'" style="cursor: pointer;">
+      <img src="../../static/style/mail.png" alt="Mail">
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

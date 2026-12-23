@@ -2,8 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <link rel="stylesheet" href="../static/style/style.css">
-  <link rel="stylesheet" href="../static/style/techniques_style.css">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style/style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='style/techniques_style.css') }}">
   <title>techniques</title>
 </head>
 <body>
@@ -57,7 +57,7 @@
         <div class="pos-rel p-frame">
           <div class="pos-abs p-title"><h2>{{ p.project_name }}</h2></div>
           <div class="pos-abs p-desc">{{ p.short_description }}</div>
-          <img class="pos-rel p-img" src="../static/images/{{ p.small_image }}" alt="{{ p.small_image }}">
+          <img class="pos-rel p-img" src="{{ url_for('static', filename='images/' ~ p.small_image) }}" alt="{{ p.small_image }}">
         </div>
       </a>
 

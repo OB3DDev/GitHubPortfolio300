@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="/static/style/style.css">
+  <link rel="stylesheet" href="/static/style/project_style.css">
+  <title>ViligantOP: vulnerability analysis application</title>
+</head>
+<body>
+
+<header>
+  <div class="pos-rel align-cen h-frame">
+    <h1>Olle Berglund</h1>
+  </div>
+</header>
+
+<!--Nav communicates with myFlaskProject.py to render the correct templates with the links-->
+<nav>
+  <div class="nav">
+    <div class="pos-rel n-frame">
+      <div class="n-button n-home"><a href="/index/">HOME</a></div>
+      <div class="n-button n-list"><a href="/list/">PROJECTS</a></div>
+      <div class="n-button n-techniques"><a href="/techniques/">TECHNIQUES</a></div>
+    </div>
+  </div>
+</nav>
+
+<main>
+  <div class="container">
+    
+    <!--With myFlaskProject.py sending the project's data into project.html it can easily be accessed and used-->
+    <div class="pos-rel p-title">ViligantOP: vulnerability analysis application</div>
+      <div class="p-hero">
+        <div class="p-hero_media">
+            <img class="pos-rel p-big_img" src="/static/images/Big_img_CVE.png" alt="Big project image">
+            <div class="p-big_caption"></div>
+        </div>
+            <div class="p-info">
+          Project ID: 5<br>
+          Course ID:  TDP028<br>
+          Course name:  Projekt: Entreprenöriell programmering <br>
+          Techniques:
+          
+            <br>- Flutter
+          
+            <br>- Dart
+          
+            <br>- NVD API
+          
+            <br>- REST APIs
+          
+            <br>- JSON Parsing
+          
+            <br>- Firebase Authentication
+          
+            <br>- Cloud Firestore
+          
+            <br>- Google Gemini API
+          
+            <br>- GoRouter
+          
+          <br>Group size: 1
+          <br>Started: 2026-08-24
+          <br>Finished: 2026-12-18
+          <br>Academic credits: 10
+          <br>
+          <br>External link: <a href="https://gitlab.liu.se/ollbe526/tdp028">link</a>
+        </div>
+          
+      </div>
+      <div class="pos-rel p-content">
+        <div class="p-text">
+           I developed a vulnerability analysis application using Flutter and Dart. The application integrates the National Vulnerability Database (NVD) API to search for known security vulnerabilities and process data returned in different JSON structures. It also integrates Google&#39;s Gemini API to provide AI-assisted explanations of vulnerabilities and their potential impact. Firebase Authentication and Cloud Firestore are used to manage user authentication and store user-specific data, including saved vulnerabilities and chat messages. Additional features include searching saved vulnerabilities, tracking application usage through statistics, and a responsive user interface with customizable appearance settings.
+        </div>
+      </div>
+    <img class="pos-rel p-small_img" src="/static/images/Small_img_CVE.png" alt="Small project image">
+    <div class="p-small_caption"></div>
+  </div>
+</main>
+
+<footer class="pos-rel f-frame">
+  <div class="text">MORE</div>
+  <div class="social-row">
+    <div class="social-media" onclick="window.open('https://gitlab.liu.se/maxbj078-ollbe526', '_blank')" style="cursor: pointer;">
+      <img src="/static/style/gitlab.png" alt="GitLab">
+    </div>
+    <div class="social-media"  onclick="window.open('https://www.instagram.com/olle.t.berglund/', '_blank')"  style="cursor: pointer;">
+      <img src="/static/style/instagram.png" alt="Instagram">
+    </div>
+    <div class="social-media" onclick="window.location.href='mailto:ollbe526@student.liu.se.com'" style="cursor: pointer;">
+      <img src="/static/style/mail.png" alt="Mail">
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

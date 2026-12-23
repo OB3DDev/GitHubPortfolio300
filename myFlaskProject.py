@@ -10,9 +10,9 @@ app = Flask(__name__)
 
 def get_lp(projects):
     for p in projects: #Loops through all projects
-        p["start_date_obj"] = datetime.strptime(p["start_date"], "%Y-%m-%d") #Fins the projects start date and converts it into a form of value which can be compared to other values like int
+        p["end_date_obj"] = datetime.strptime(p["end_date"], "%Y-%m-%d") #Fins the projects end date and converts it into a form of value which can be compared to other values like int
     
-    projects.sort(key=lambda p: p["start_date"], reverse=True) #Sorts the list of projects from lowest date to highest date then flips that list putting the latest project at index 0
+    projects.sort(key=lambda p: p["end_date"], reverse=True) #Sorts the list of projects from lowest date to highest date then flips that list putting the latest project at index 0
 
     # Get latest project (the first one after sorting)
     latest_project = projects[0]
@@ -27,14 +27,14 @@ def home():
     #Renders the index.html file in templates and returns projects as list and latest_project as dict
     return render_template('index.html', projects=projects, latest_project=latest_project) 
 
-@app.route('/index') #Same as '/'
+@app.route('/index/') #Same as '/'
 def index():
     projects = db.load("data.json")
 
     latest_project = get_lp(projects)
     return render_template('index.html', projects=projects, latest_project=latest_project)
 
-@app.route('/list', methods=['GET', 'POST'])
+@app.route('/list/', methods=['GET', 'POST'])
 def list():
     try:
         #Gets project data from json file
@@ -54,9 +54,9 @@ def list():
         techniques = [selected_tech] if selected_tech else None
 
         get_sort_by = request.args.get("sort_by")
-        sort_by = get_sort_by  if get_sort_by  is not None else 'start_date'
+        sort_by = get_sort_by  if get_sort_by  is not None else 'end_date'
 
-        sort_order = request.args.get("sort_order") or "asc" # sets sort order to users chosie otherwise default to asc
+        sort_order = request.args.get("sort_order") or "desc" # sets sort order to users chosie otherwise set default 
 
         #gets the projects from db 
         sorted_projects = db.search(
@@ -92,7 +92,7 @@ def list():
         traceback.print_exc() 
         return f"Error: {e}", 500
 
-@app.route('/techniques', methods=['GET', 'POST']) #Incorporates methods 'GET' and 'POST'
+@app.route('/techniques/', methods=['GET', 'POST']) #Incorporates methods 'GET' and 'POST'
 def techniques():
     projects = db.load("data.json") #Loads data file (data.json)
     techs = db.get_techniques(projects) #Finds all techniques used in all projects
@@ -116,7 +116,7 @@ def techniques():
     )
 
 
-@app.route('/project/<int:p_id>')#Has a extended route with a 'int:p_id' (project ID) for rendering the wanted project
+@app.route('/project/<int:p_id>/')#Has a extended route with a 'int:p_id' (project ID) for rendering the wanted project
 def project(p_id):
     projects = db.load("data.json") #Load data file (data.json)
 

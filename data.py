@@ -101,8 +101,6 @@ def search_sort(entries, sort_by, sort_order):
     elif sort_by == "project_id":
         entries = sorted(entries, key=lambda x: x['project_id'], reverse=desc)
 
-
-
     return entries 
             
 def get_techniques(db):
